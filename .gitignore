@@ -1,0 +1,35 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ===== Virtual environments =====
+.venv/
+venv/
+env/
+
+# ===== Pytest =====
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# ===== Linters / formatters =====
+.flake8
+.mypy_cache/
+.ruff_cache/
+
+# ===== Pre-commit =====
+.pre-commit-config.yaml.lock
+
+# ===== Build / packaging =====
+build/
+dist/
+*.egg-info/
+
+# ===== IDE =====
+.idea/
+.vscode/
+
+# ===== OS =====
+.DS_Store
